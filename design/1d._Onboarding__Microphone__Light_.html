@@ -1,0 +1,178 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Onboarding — Microphone permission (Light)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1dac6a7763fc0f0f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-start': '#4F46E5',
+        'accent-end': '#7C3AED',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+        'light-primary': '#4338CA',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EEF2FF',
+        'light-on-primary-container': '#312E81',
+        'light-secondary': '#52525B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F4F4F5',
+        'light-on-secondary-container': '#27272A',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#991B1B',
+        'light-background': '#F5F5F7',
+        'light-on-background': '#111114',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E8E8ED',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFFFFF',
+        'light-surface-container': '#F2F2F6',
+        'light-surface-container-high': '#E6E6EC',
+        'light-surface-container-highest': '#DCDCE4',
+        'light-on-surface': '#111114',
+        'light-surface-variant': '#F2F2F6',
+        'light-on-surface-variant': '#52525E',
+        'light-outline': '#71717A',
+        'light-outline-variant': '#E4E4EB',
+        'light-inverse-surface': '#1C1C21',
+        'light-inverse-on-surface': '#F4F4F6',
+        'light-inverse-primary': '#C7D2FE',
+        'dark-primary': '#C7D2FE',
+        'dark-on-primary': '#1E1B4B',
+        'dark-primary-container': '#312E81',
+        'dark-on-primary-container': '#E0E7FF',
+        'dark-secondary': '#D4D4D8',
+        'dark-on-secondary': '#18181B',
+        'dark-secondary-container': '#27272F',
+        'dark-on-secondary-container': '#E4E4E7',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#7F1D1D',
+        'dark-error-container': '#7F1D1D',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0F0F12',
+        'dark-on-background': '#F4F4F6',
+        'dark-surface': '#111114',
+        'dark-surface-dim': '#0B0B0E',
+        'dark-surface-bright': '#2C2C35',
+        'dark-surface-container-lowest': '#0B0B0E',
+        'dark-surface-container-low': '#18181D',
+        'dark-surface-container': '#1E1E25',
+        'dark-surface-container-high': '#272730',
+        'dark-surface-container-highest': '#32323D',
+        'dark-on-surface': '#F4F4F6',
+        'dark-surface-variant': '#272730',
+        'dark-on-surface-variant': '#A1A1AA',
+        'dark-outline': '#71717A',
+        'dark-outline-variant': '#2C2C36',
+        'dark-inverse-surface': '#F4F4F6',
+        'dark-inverse-on-surface': '#18181B',
+        'dark-inverse-primary': '#4338CA',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'orb-breathe': '3200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'orb-breathe': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'orb-breathe': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <main class="min-h-screen w-full max-w-sm mx-auto px-6 py-8 flex flex-col justify-between">
+    <header class="flex items-center justify-between">
+      <div class="flex items-center gap-2" aria-label="Step 4 of 4">
+        <span class="w-1.5 h-1.5 rounded-full bg-light-surface-container-highest dark:bg-dark-surface-container-highest"></span>
+        <span class="w-1.5 h-1.5 rounded-full bg-light-surface-container-highest dark:bg-dark-surface-container-highest"></span>
+        <span class="w-1.5 h-1.5 rounded-full bg-light-surface-container-highest dark:bg-dark-surface-container-highest"></span>
+        <span class="w-6 h-1.5 rounded-full bg-gradient-to-r from-accent-start to-accent-end"></span>
+      </div>
+      <button data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" type="button" class="inline-flex items-center justify-center h-12 px-4 rounded-full bg-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-lg">
+        <span data-design-text-token="label-lg">Not now</span>
+      </button>
+    </header>
+
+    <section class="flex flex-col items-center text-center gap-8 my-auto py-8">
+      <div class="w-56 h-56 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container flex items-center justify-center">
+        <div class="w-28 h-28 rounded-full bg-gradient-to-br from-accent-start to-accent-end flex items-center justify-center text-light-on-primary">
+          <span class="material-symbols-rounded text-[48px]" aria-hidden="true">mic</span>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-3 max-w-xs">
+        <h1 class="font-display text-display-lg-mobile text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="display-lg-mobile">Hear you clearly</h1>
+        <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg">
+          Allow microphone access so [App Name] can listen when you tap the orb. You can always type instead.
+        </p>
+      </div>
+    </section>
+
+    <footer class="pt-4">
+      <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-2 h-12 px-6 rounded-full bg-gradient-to-r from-accent-start to-accent-end text-light-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change active:scale-[0.98]">
+        <span class="material-symbols-rounded text-[20px]" aria-hidden="true">mic</span>
+        <span data-design-text-token="label-lg">Allow microphone</span>
+      </button>
+    </footer>
+  </main>
+
+
+</body></html>

@@ -1,0 +1,201 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-accent-start: #4F46E5;
+  --color-accent-end: #7C3AED;
+  --color-success: #16A34A;
+  --color-on-success: #272727;
+  --color-warning: #D97706;
+  --color-on-warning: #2A2A2A;
+
+  --color-light-primary: #4338CA;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #EEF2FF;
+  --color-light-on-primary-container: #312E81;
+  --color-light-secondary: #52525B;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #F4F4F5;
+  --color-light-on-secondary-container: #27272A;
+  --color-light-error: #DC2626;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FEE2E2;
+  --color-light-on-error-container: #991B1B;
+  --color-light-background: #F5F5F7;
+  --color-light-on-background: #111114;
+  --color-light-surface: #FFFFFF;
+  --color-light-surface-dim: #E8E8ED;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FFFFFF;
+  --color-light-surface-container: #F2F2F6;
+  --color-light-surface-container-high: #E6E6EC;
+  --color-light-surface-container-highest: #DCDCE4;
+  --color-light-on-surface: #111114;
+  --color-light-surface-variant: #F2F2F6;
+  --color-light-on-surface-variant: #52525E;
+  --color-light-outline: #71717A;
+  --color-light-outline-variant: #E4E4EB;
+  --color-light-inverse-surface: #1C1C21;
+  --color-light-inverse-on-surface: #F4F4F6;
+  --color-light-inverse-primary: #C7D2FE;
+
+  --color-dark-primary: #C7D2FE;
+  --color-dark-on-primary: #1E1B4B;
+  --color-dark-primary-container: #312E81;
+  --color-dark-on-primary-container: #E0E7FF;
+  --color-dark-secondary: #D4D4D8;
+  --color-dark-on-secondary: #18181B;
+  --color-dark-secondary-container: #27272F;
+  --color-dark-on-secondary-container: #E4E4E7;
+  --color-dark-error: #FCA5A5;
+  --color-dark-on-error: #7F1D1D;
+  --color-dark-error-container: #7F1D1D;
+  --color-dark-on-error-container: #FEE2E2;
+  --color-dark-background: #0F0F12;
+  --color-dark-on-background: #F4F4F6;
+  --color-dark-surface: #111114;
+  --color-dark-surface-dim: #0B0B0E;
+  --color-dark-surface-bright: #2C2C35;
+  --color-dark-surface-container-lowest: #0B0B0E;
+  --color-dark-surface-container-low: #18181D;
+  --color-dark-surface-container: #1E1E25;
+  --color-dark-surface-container-high: #272730;
+  --color-dark-surface-container-highest: #32323D;
+  --color-dark-on-surface: #F4F4F6;
+  --color-dark-surface-variant: #272730;
+  --color-dark-on-surface-variant: #A1A1AA;
+  --color-dark-outline: #71717A;
+  --color-dark-outline-variant: #2C2C36;
+  --color-dark-inverse-surface: #F4F4F6;
+  --color-dark-inverse-on-surface: #18181B;
+  --color-dark-inverse-primary: #4338CA;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-2xl: 28px;
+
+  --font-display: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-headline: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-title: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-body: "Inter", "Plus Jakarta Sans", sans-serif;
+  --font-label: "Inter", "Plus Jakarta Sans", sans-serif;
+
+  --text-display-lg: 36px;
+  --text-display-lg--line-height: 44px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 600;
+
+  --text-display-lg-mobile: 28px;
+  --text-display-lg-mobile--line-height: 34px;
+  --text-display-lg-mobile--letter-spacing: -0.4px;
+  --text-display-lg-mobile--font-weight: 600;
+
+  --text-headline-lg: 24px;
+  --text-headline-lg--line-height: 30px;
+  --text-headline-lg--letter-spacing: -0.3px;
+  --text-headline-lg--font-weight: 600;
+
+  --text-headline-md: 20px;
+  --text-headline-md--line-height: 26px;
+  --text-headline-md--letter-spacing: -0.2px;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 22px;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 500;
+
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0px;
+  --text-label-lg--font-weight: 500;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.1px;
+  --text-label-sm--font-weight: 500;
+
+  --transition-duration-state-change: 120ms;
+  --transition-duration-surface-enter: 240ms;
+  --transition-duration-orb-breathe: 3200ms;
+  --transition-timing-function-state-change: ease-out;
+  --transition-timing-function-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+}
+
+.material-symbols-rounded {
+  font-family: "Material Symbols Rounded";
+  font-weight: normal;
+  font-style: normal;
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  -webkit-font-smoothing: antialiased;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes orbRipple {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.45;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+@keyframes waveBar {
+  0%, 100% {
+    transform: scaleY(0.45);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-ripple-1 {
+  animation: orbRipple 2.4s cubic-bezier(0.2, 0, 0, 1) infinite;
+}
+
+.animate-ripple-2 {
+  animation: orbRipple 2.4s cubic-bezier(0.2, 0, 0, 1) 1.2s infinite;
+}
+
+.wave-bar {
+  transform-origin: center;
+  animation: waveBar 1.1s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ripple-1,
+  .animate-ripple-2,
+  .wave-bar {
+    animation: none;
+  }
+}

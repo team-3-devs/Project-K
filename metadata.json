@@ -1,0 +1,6 @@
+{
+  "name": "Kora — Personal Voice Assistant",
+  "description": "Calm, privacy-first personal voice assistant for managing your calendar, to-dos, calls, and daily expenses.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
